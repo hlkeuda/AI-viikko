@@ -38,8 +38,8 @@ def lainaa(kirja_id, eraantyy):
 
 def myohastymismaksu(eraantyy, palautettu):
     paivia = (palautettu - eraantyy).days
-    if paivia >= 0:
-        return (paivia + 1) * 0.50
+    if paivia > 0:
+        return (paivia) * 0.50
     return 0
 
 
