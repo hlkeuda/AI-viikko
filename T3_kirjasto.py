@@ -26,9 +26,8 @@ def lisaa_kirja(nimi, kirjoittaja):
 
 
 def hae_kirjat(hakusana):
-    sql = "SELECT * FROM kirjat WHERE nimi LIKE '%" + hakusana + "%'"
-    return yhteys.execute(sql).fetchall()
-
+    sql = "SELECT * FROM kirjat WHERE nimi LIKE ?"
+    return yhteys.execute(sql, ("%" + hakusana + "%",)).fetchall()
 
 def lainaa(kirja_id, eraantyy):
     yhteys.execute(
