@@ -34,7 +34,7 @@ def lainaa(kirja_id, eraantyy):
         "UPDATE kirjat SET lainassa = 1, eraantyy = ? WHERE id = ?",
         (eraantyy.isoformat(), kirja_id),
     )
-
+    yhteys.commit()
 
 def myohastymismaksu(eraantyy, palautettu):
     paivia = (palautettu - eraantyy).days
