@@ -7,6 +7,7 @@ import importlib
 # Vaiheessa 4 vaihdat sanan toiseen: "T2_toinen_tekoaly".
 TESTATTAVA = "alennus"
 
+
 alennettu_hinta = importlib.import_module(TESTATTAVA).alennettu_hinta
 
 
